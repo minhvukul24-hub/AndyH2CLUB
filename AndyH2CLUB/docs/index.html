@@ -1,0 +1,50 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AndyH2CLUB – Trợ thủ miễn phí cho DJ</title>
+<meta name="description" content="Phần mềm miễn phí giúp DJ tải, sắp xếp và chuẩn bị nhạc trên Windows.">
+<meta property="og:title" content="AndyH2CLUB – Tặng anh em DJ">
+<meta property="og:description" content="Dò BPM, tông Camelot, auto cue, xuất XML rekordbox. Miễn phí.">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--card:#f5f5f7;--text:#1d1d1f;--dim:#6e6e73;--blue:#0a6fe8}
+@media(prefers-color-scheme:dark){:root{--bg:#161618;--card:#242427;--text:#f5f5f7;--dim:#a1a1a6}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,"Segoe UI",sans-serif}
+main{max-width:960px;margin:auto;padding:48px 20px;text-align:center}
+h1{font-size:clamp(34px,7vw,60px);line-height:1.15}
+h2{margin:56px 0 16px}
+p{color:var(--dim)}
+.btn{display:inline-block;margin:24px 0 8px;padding:14px 32px;border-radius:99px;background:var(--blue);color:#fff;font-weight:600;text-decoration:none}
+img{width:100%;margin-top:32px;border-radius:14px;box-shadow:0 20px 60px #0005}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;text-align:left}
+.grid div{background:var(--card);padding:20px;border-radius:16px}
+ol{display:inline-block;text-align:left}
+footer{margin-top:56px;font-size:14px}
+a{color:var(--blue)}
+</style></head><body><main>
+<h1>AndyH2CLUB</h1>
+<p>Trợ thủ cho DJ trên Windows. Miễn phí, mã nguồn mở, không cần key.</p>
+<a class="btn" id="tai" href="#">Tải miễn phí cho Windows</a>
+<p>Windows 10/11 64-bit · Đã kèm FFmpeg</p>
+<img src="anh.png" alt="Giao diện AndyH2CLUB (ảnh chụp với dữ liệu mẫu)">
+<h2>Làm được gì?</h2>
+<div class="grid">
+<div><b>Dò BPM và tông</b><p>Đo nhịp, ước lượng tông Camelot để mix hòa âm.</p></div>
+<div><b>Auto cue</b><p>Đặt sẵn Intro, Drop, Break, Outro và xuất XML cho rekordbox.</p></div>
+<div><b>Dạng sóng 3 màu</b><p>Xem bass, mid, treble kèm điểm cue.</p></div>
+<div><b>Dọn thư viện</b><p>Sửa tên bài, phân dòng nhạc, tìm bài trùng.</p></div>
+<div><b>Đổi nhịp</b><p>Tạo bản sao ở BPM mới, giữ nguyên cao độ.</p></div>
+<div><b>Tải nhạc</b><p>Từ MediaFire, Google Drive, Facebook, SoundCloud.</p></div>
+</div>
+<h2>Cài đặt</h2>
+<ol><li>Tải file ZIP và giải nén.</li><li>Mở <b>AndyH2CLUB.exe</b> trong thư mục vừa giải nén.</li>
+<li>Nếu Windows cảnh báo do phần mềm chưa ký số, chỉ bấm “More info” → “Run anyway” khi bạn tải đúng từ trang này.</li></ol>
+<footer><p>Chỉ tải và chia sẻ nhạc bạn có quyền sử dụng. Có dùng <a href="https://ffmpeg.org">FFmpeg</a>.<br><a id="ma" href="#">Mã nguồn trên GitHub</a></p></footer>
+</main><script>
+// Tự nhận kho GitHub từ địa chỉ tên.github.io/kho
+const user = location.hostname.split(".")[0], repo = location.pathname.split("/")[1];
+if (location.hostname.endsWith(".github.io") && repo) {
+  const url = `https://github.com/${user}/${repo}`;
+  document.getElementById("tai").href = url + "/releases/latest/download/AndyH2CLUB.zip";
+  document.getElementById("ma").href = url;
+}
+</script></body></html>

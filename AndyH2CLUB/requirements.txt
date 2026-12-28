@@ -1,0 +1,8 @@
+yt-dlp
+gdown
+requests
+mutagen
+numpy
+pillow
+customtkinter
+tkinterdnd2
